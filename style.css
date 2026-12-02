@@ -37,7 +37,7 @@ header p {
 
 .card {
   max-width: 640px;
-  margin: 0 auto;
+  margin: 0 auto 16px;
   padding: 16px;
   background: var(--superficie);
   border-radius: 12px;
