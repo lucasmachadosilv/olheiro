@@ -58,3 +58,12 @@ catalogo.innerHTML += `
     </article>
 `;
 }
+
+
+const botoes = document.querySelectorAll(".filtros button");
+console.log(botoes.length);
+for (let i = 0; i < botoes.length; i++) {
+    botoes[i].addEventListener("click", function () {
+        console.log("clicou no botao " + botoes[i].innerText);
+    });
+}
