@@ -1,5 +1,50 @@
-const analises = [{ nome: "Gabriel Barbosa", clube: "Santos FC (Cruzeiro)", posicao: "Centroavante", resumo: "Um camisa 9 raro no futebol, sua movimentação e faro de gol são T1 do Brasil, peca na fragilidade com a perna não dominante." }, { nome: "Danilo Santos", clube: "Botafogo SAF", posicao: "volante", resumo: "Um verdadeiro meio campista pulmão, qualidade tanto para defender quanto para atacar a área, se da bem sendo camisa 5 e camisa 8. Elite no Brasil." }, { nome: "Arthur Dias", clube: "Athletico Paranaense", posicao: "zagueiro", resumo: "Faz parte da nova geração de zagueiros, construtor e versátil. Pode atuar na lateral também, além de construir, é otimo destruidor também. Seguro e com muito potencial." }];
+const analises = [
+    {
+        nome: "Gabriel Barbosa",
+        nacionalidade: "Brasileiro",
+        pe: "Esquerdo",
+        idade: 30,
+        clube: "Santos FC (Cruzeiro)",
+        posicao: "Centroavante",
+        nota: 9,
+        resumo: "Centroavante que é flecha e arco: ataca a última linha e também lança quem ataca, criando muitas chances. É frio na cara do gol, mas pode melhorar, e peca no uso da perna ruim.",
+        pontosFortes: [
+            "Ataca as costas do zagueiro fazendo o facão (diagonal nas costas da defesa).",
+            "Roda bastante com bola pelo campo, não fica preso na área.",
+            "Passe para quem ataca a profundidade: recebe e, em dois toques, lança o companheiro.",
+            "Cria muitas chances, sendo arco ou flecha."
+        ],
+        pontosAMelhorar: [
+            "Perna direita quase nula.",
+            "Não é um Cabeceio: raros gols de cabeça.",
+            "Bola parada: se posiciona fora da área ou da disputa aérea.",
+            "Finalização: é frio na cara do gol, mas pode melhorar o aproveitamento."
+        ],
+        encaixe: "Rende mais num time relacional (jogadores próximos, tabelas e passes curtos) com proposição de jogo.",
+        fonteStats: "Sofascore, Brasileirão 2026 encerrado (02/12)",
+        stats: {
+            gols: 16,
+            jogos: 30,
+            assistencias: 5,
+            xg: 16.22,
+            grandesChancesPerdidas: 16
+        }
+    },
+    {
+        nome: "Danilo Santos",
+        clube: "Botafogo SAF",
+        posicao: "Volante",
+        resumo: "Um verdadeiro meio campista pulmão, qualidade tanto para defender quanto para atacar a área, se da bem sendo camisa 5 e camisa 8. Elite no Brasil."
+    },
+    {
+        nome: "Arthur Dias",
+        clube: "Athletico Paranaense",
+        posicao: "Zagueiro",
+        resumo: "Faz parte da nova geração de zagueiros, construtor e versátil. Pode atuar na lateral também, além de construir, é otimo destruidor também. Seguro e com muito potencial."
+    }
+];
 console.log(analises.length);
+console.log(analises[0].stats.xg);
 const catalogo = document.querySelector("#catalogo");
 
 for (let i = 0; i < analises.length; i++) {
