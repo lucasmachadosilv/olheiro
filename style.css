@@ -52,3 +52,27 @@ header p {
   background: var(--destaque);
   font-weight: 700;
 }
+
+.filtros {
+  max-width: 640px;
+  margin: 0 auto 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filtros button {
+  background: var(--superficie);
+  color: var(--texto);
+  border: 1px solid var(--texto-suave);
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-family: var(--fonte);
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.filtros button:hover {
+  border-color: var(--destaque);
+  color: var(--destaque);
+}
