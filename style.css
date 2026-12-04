@@ -124,3 +124,36 @@ header p {
 .nota-9   { background: #00B4D8; }
 .nota-9-5 { background: #0096C7; }
 .nota-10  { background: #3B82F6; }
+
+.card h2 {
+  margin: 12px 0 2px;
+  font-size: 20px;
+}
+
+.card .clube {
+  margin: 0;
+  color: var(--texto-suave);
+  font-size: 14px;
+}
+
+.card .posicao {
+  display: inline-block;
+  margin: 10px 0 0;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: rgba(59, 130, 246, 0.15);
+  color: var(--destaque);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.card .resumo {
+  margin: 10px 0 0;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  overflow: hidden;
+}

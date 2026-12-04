@@ -50,9 +50,9 @@ catalogo.innerHTML += `
     <article class="card">
         <div class="foto">GB</div>
         <h2>${analises[i].nome}</h2>
-        <p>${analises[i].clube}</p>
-        <p>${analises[i].posicao}</p>
-        <p>${analises[i].resumo}</p>
+        <p class="clube">${analises[i].clube}</p>
+        <p class="posicao">${analises[i].posicao}</p>
+        <p class="resumo">${analises[i].resumo}</p>
     </article>
 `;
 }
@@ -73,15 +73,15 @@ for (let i = 0; i < botoes.length; i++) {
                 <article class="card">
                 <div class="foto">GB</div>
                 <h2>${analises[j].nome}</h2>
-                <p>${analises[j].clube}</p>
-                <p>${analises[j].posicao}</p>
-                <p>${analises[j].resumo}</p>
+                <p class="clube">${analises[j].clube}</p>
+                <p class="posicao">${analises[j].posicao}</p>
+                <p class="resumo">${analises[j].resumo}</p>
                 </article>
 `; 
             }
         }
         if (catalogo.innerHTML === "") {
-            catalogo.innerHTML = "<p>Nenhum jogador encontrado para essa posição.</p>";
+            catalogo.innerHTML = "<p class='vazio'>Nenhum jogador encontrado para essa posição.</p>";
         }
     });
 }
