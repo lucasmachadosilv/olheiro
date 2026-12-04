@@ -76,3 +76,9 @@ header p {
   border-color: var(--destaque);
   color: var(--destaque);
 }
+
+.filtros button.ativo {
+  background: var(--destaque);
+  border-color: var(--destaque);
+  color: var(--fundo);
+}

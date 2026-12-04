@@ -64,10 +64,14 @@ const botoes = document.querySelectorAll(".filtros button");
 console.log(botoes.length);
 for (let i = 0; i < botoes.length; i++) {
     botoes[i].addEventListener("click", function () {
-        const posicaoEscolhida = botoes[i].textContent;            // passo 1
-        catalogo.innerHTML = "";                // passo 2
-        for (let j = 0; j < analises.length; j++) {          // passo 3
-            if (analises[j].posicao === posicaoEscolhida) {      // passo 4
+        for (let k = 0; k < botoes.length; k++) {
+            botoes[k].classList.remove("ativo");
+        }
+        botoes[i].classList.add("ativo");
+        const posicaoEscolhida = botoes[i].textContent;          
+        catalogo.innerHTML = "";               
+        for (let j = 0; j < analises.length; j++) {         
+            if (analises[j].posicao === posicaoEscolhida) {    
                 catalogo.innerHTML += `
                 <article class="card">
                 <div class="foto">GB</div>
@@ -76,7 +80,7 @@ for (let i = 0; i < botoes.length; i++) {
                 <p>${analises[j].posicao}</p>
                 <p>${analises[j].resumo}</p>
                 </article>
-`;      // passo 5: o molde do card, com [j]
+`; 
             }
         }
     });
