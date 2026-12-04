@@ -43,8 +43,6 @@ const analises = [
         resumo: "Faz parte da nova geração de zagueiros, construtor e versátil. Pode atuar na lateral também, além de construir, é otimo destruidor também. Seguro e com muito potencial."
     }
 ];
-console.log(analises.length);
-console.log(analises[0].stats.xg);
 const catalogo = document.querySelector("#catalogo");
 
 for (let i = 0; i < analises.length; i++) {
@@ -61,7 +59,6 @@ catalogo.innerHTML += `
 
 
 const botoes = document.querySelectorAll(".filtros button");
-console.log(botoes.length);
 for (let i = 0; i < botoes.length; i++) {
     botoes[i].addEventListener("click", function () {
         for (let k = 0; k < botoes.length; k++) {
