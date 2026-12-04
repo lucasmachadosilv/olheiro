@@ -102,3 +102,25 @@ header p {
   outline: 2px solid var(--destaque);
   outline-offset: 2px;
 }
+
+.nota {
+  display: inline-block;
+  min-width: 40px;
+  padding: 4px 8px;
+  border-radius: 8px;
+  font-weight: 700;
+  text-align: center;
+  color: #111827;
+}
+
+.nota-5   { background: #D90429; color: #ffffff; }
+.nota-5-5 { background: #EF233C; color: #ffffff; }
+.nota-6   { background: #F77F00; }
+.nota-6-5 { background: #F8961E; }
+.nota-7   { background: #F9C74F; }
+.nota-7-5 { background: #A7C957; }
+.nota-8   { background: #6A994E; }
+.nota-8-5 { background: #2A9D8F; }
+.nota-9   { background: #00B4D8; }
+.nota-9-5 { background: #0096C7; }
+.nota-10  { background: #3B82F6; }
