@@ -82,3 +82,14 @@ header p {
   border-color: var(--destaque);
   color: var(--fundo);
 }
+
+#catalogo {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.vazio {
+  color: var(--texto-suave);
+  text-align: center;
+  padding: 32px 0;
+}

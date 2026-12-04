@@ -71,7 +71,7 @@ for (let i = 0; i < botoes.length; i++) {
         const posicaoEscolhida = botoes[i].textContent;          
         catalogo.innerHTML = "";               
         for (let j = 0; j < analises.length; j++) {         
-            if (analises[j].posicao === posicaoEscolhida) {    
+            if (analises[j].posicao === posicaoEscolhida || posicaoEscolhida === "Todas") {    
                 catalogo.innerHTML += `
                 <article class="card">
                 <div class="foto">GB</div>
@@ -82,6 +82,9 @@ for (let i = 0; i < botoes.length; i++) {
                 </article>
 `; 
             }
+        }
+        if (catalogo.innerHTML === "") {
+            catalogo.innerHTML = "<p>Nenhum jogador encontrado para essa posição.</p>";
         }
     });
 }
